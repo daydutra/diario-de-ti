@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário de TI | Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-[#1f1f1f] text-[#cccccc] min-h-screen flex flex-col">
+    <div id="topo"></div>
+
+    <header class="bg-[#181818] border-b border-[#2b2b2b] sticky top-0 z-10 w-full">
+        <nav class="w-full px-4 flex flex-wrap items-center justify-between gap-2">
+            <span class="py-3 text-sm font-mono text-[#3794ff] font-semibold">
+                <i class="fa-solid fa-code mr-2"></i>diario-de-ti/
+            </span>
+
+            <ul class="flex flex-wrap text-sm font-mono">
+                <li>
+                    <a href="#sobre-mim" class="block px-4 py-3 border-t-2 border-[#007acc] bg-[#1f1f1f] text-white">
+                        sobre-mim.md
+                    </a>
+                </li>
+                <!--
+                <li>
+                    <a href="#senac"
+                        class="block px-4 py-3 border-t-2 border-transparent text-[#858585] hover:text-[#cccccc] hover:bg-[#252526] transition-colors">
+                        senac/
+                    </a>
+                </li>
+                -->
+                <!--
+                <li>
+                    <a href="#tecnico-informatica"
+                        class="block px-4 py-3 border-t-2 border-transparent text-[#858585] hover:text-[#cccccc] hover:bg-[#252526] transition-colors">
+                        tecnico-ti/
+                    </a>
+                </li>
+                -->
+                <!--
+                <li>
+                    <a href="#lives"
+                        class="block px-4 py-3 border-t-2 border-transparent text-[#858585] hover:text-[#cccccc] hover:bg-[#252526] transition-colors">
+                        jornada-programacao-do-zero/
+                    </a>
+                </li>
+                -->
+            </ul>
+        </nav>
+    </header>
+
+    <div class="flex flex-col md:flex-row flex-1 w-full">
+
+        <aside aria-label="Navegação e redes sociais"
+            class="bg-[#181818] border-b md:border-b-0 md:border-r border-[#2b2b2b] md:w-14 shrink-0 flex md:flex-col items-center justify-between px-3 py-2 md:py-4 gap-4 md:sticky md:top-[45px] md:h-[calc(100vh-45px)]">
+
+            <nav class="flex md:flex-col items-center gap-2 text-[#858585]">
+                <a href="#sobre-mim" title="Sobre mim" aria-label="Sobre mim"
+                    class="w-10 h-10 flex items-center justify-center rounded border-l-2 border-[#007acc] text-white bg-[#252526]/60">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+                <!--
+                <a href="#senac" title="Senac — Lógica de Programação" aria-label="Senac — Lógica de Programação"
+                    class="w-10 h-10 flex items-center justify-center rounded border-l-2 border-transparent hover:text-white hover:bg-[#252526] transition-colors">
+                    <i class="fa-solid fa-book-open"></i>
+                </a>
+                -->
+                <!--
+                <a href="#tecnico-informatica" title="Técnico em Informática" aria-label="Técnico em Informática"
+                    class="w-10 h-10 flex items-center justify-center rounded border-l-2 border-transparent hover:text-white hover:bg-[#252526] transition-colors">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </a>
+                -->
+                <!--
+                <a href="#lives" title="Jornada Programação do Zero" aria-label="Jornada Programação do Zero"
+                    class="w-10 h-10 flex items-center justify-center rounded border-l-2 border-transparent hover:text-white hover:bg-[#252526] transition-colors">
+                    <i class="fa-solid fa-file-pdf"></i>
+                </a>
+                -->
+            </nav>
+
+            <div class="flex md:flex-col items-center gap-2 text-[#858585]">
+                <a href="https://github.com/daydutra" target="_blank" rel="noopener noreferrer" title="GitHub"
+                    aria-label="GitHub"
+                    class="w-10 h-10 flex items-center justify-center rounded hover:text-[#3794ff] hover:bg-[#252526] transition-colors">
+                    <i class="fa-brands fa-github text-lg"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/dayane-dutra-b73825432/" target="_blank" rel="noopener noreferrer"
+                    title="LinkedIn" aria-label="LinkedIn"
+                    class="w-10 h-10 flex items-center justify-center rounded hover:text-[#3794ff] hover:bg-[#252526] transition-colors">
+                    <i class="fa-brands fa-linkedin text-lg"></i>
+                </a>
+                <a href="https://www.instagram.com/adayanedutra/" target="_blank" rel="noopener noreferrer"
+                    title="Instagram" aria-label="Instagram"
+                    class="w-10 h-10 flex items-center justify-center rounded hover:text-[#3794ff] hover:bg-[#252526] transition-colors">
+                    <i class="fa-brands fa-instagram text-lg"></i>
+                </a>
+                <a href="https://www.tiktok.com/@adayanedutra?is_from_webapp=1&sender_device=pc" target="_blank"
+                    rel="noopener noreferrer" title="TikTok" aria-label="TikTok"
+                    class="w-10 h-10 flex items-center justify-center rounded hover:text-[#3794ff] hover:bg-[#252526] transition-colors">
+                    <i class="fa-brands fa-tiktok text-lg"></i>
+                </a>
+            </div>
+        </aside>
+
+        <main class="flex-1 w-full px-6 sm:px-10 py-10 space-y-12">
+
+            <div class="space-y-3 border-b border-[#2b2b2b] pb-8">
+                <h1 class="text-3xl sm:text-4xl font-bold text-white font-mono">Meu Diário de TI</h1>
+                <p class="text-[#3794ff] font-mono text-sm">Ora, ora, você por aqui?!</p>
+                <p class="text-[#cccccc] leading-relaxed">Já que veio, sinta-se em casa e acompanhe minha jornada
+                    de estudos e evolução pelo maravilhoso mundo da tecnologia.</p>
+            </div>
+
+            <section id="sobre-mim" class="bg-[#252526] border border-[#2b2b2b] rounded-md py-6 pr-6 pl-4 sm:py-8 sm:pr-8 sm:pl-4 space-y-10">
+
+                <div class="grid grid-cols-1 md:grid-cols-[60px_1fr] gap-3 md:gap-5 items-start">
+                    <div
+                        class="relative font-mono text-[11px] md:text-right md:pr-3 md:border-r md:border-[#3c3c3c] pt-1 select-none leading-tight whitespace-nowrap">
+                        <span
+                            class="hidden md:block absolute -right-[5px] top-2.5 w-2 h-2 rounded-full bg-[#3794ff] ring-4 ring-[#252526]"></span>
+                        <span class="text-[#858585]">01</span>
+                        <span class="block text-[#b5cea8] font-semibold">mai/97</span>
+                        <span class="block text-[9.5px] text-[#6a9955]">// gênese</span>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row gap-8 items-start">
+                        <div class="space-y-4 flex-1 leading-relaxed">
+                            <h2
+                                class="text-xl sm:text-2xl font-bold text-white font-mono border-b border-[#2b2b2b] pb-2">
+                                <span class="text-[#569cd6]">#</span> Sobre mim
+                            </h2>
+                            <h3 class="text-lg font-semibold text-[#dcdcaa] font-mono">
+                                Permita-me apresentar-me...
+                            </h3>
+                            <p>Espero que você tenha lido esse título me imaginando de smoking segurando uma taça de
+                                champanhe <em class="text-[#ce9178]">(existe smoking feminino?)</em>. Não aceito menos
+                                que isso!</p>
+                            <p>Bem, eu sou a <strong class="text-white">Dayane</strong>, mas pode me chamar de <strong
+                                    class="text-white">Day</strong>. No exato momento em que vos escrevo, estou na marca
+                                dos <strong class="text-white">29 anos e 4 meses</strong>. Sim, eu sei que a carinha é de
+                                <span class="text-[#b5cea8] font-mono">18</span> e a energia é de <span
+                                    class="text-[#b5cea8] font-mono">15</span>, mas sou uma terráquea desde <strong
+                                    class="text-[#b5cea8] font-mono">maio de 1997</strong>. Já aviso, de antemão, que vou
+                                arredondar minha idade para <span class="text-[#b5cea8] font-mono">30</span> para dar mais
+                                peso e emoção à minha história, afinal, uma mulher de 29 anos é só uma mocinha frágil e
+                                indefesa no auge da sua adolescência, mas uma mulher de 30 anos é uma mulher vivida, uma
+                                deusa, uma louca, uma feiticeira... uma mulher demais!</p>
+                            <p>Além de alta, linda, cheirosa, inteligente, gente boa e modesta, eu sou... <strong
+                                    class="text-[#4ec9b0]">estudante de TI</strong>. Pois é, meus amigos, quem diria?
+                                Esse é, sem dúvidas, um daqueles cuspes que eu dei pra cima e que caíram bem no meio da
+                                minha cara! Como diria um sábio pensador contemporâneo, vulgo Justin Bieber: "<strong
+                                    class="text-[#ce9178]">Never say never!</strong>".</p>
+                            <p>Ah! E preciso dizer que eu falo pra caramba? Imaginei que não mesmo.</p>
+                            <p>Pois é! Essa sou eu.</p>
+                        </div>
+
+                        <figure class="shrink-0 mx-auto md:mx-0 w-48 sm:w-56 space-y-2">
+                            <img src="imagens/foto-apresentacao.jpeg"
+                                alt="Foto da mulher mais linda do mundo com um baita sorrisão"
+                                class="w-full rounded-md border border-[#3c3c3c] shadow-lg">
+                            <figcaption class="text-xs font-mono text-[#6a9955] text-center">// Oitava maravilha do
+                                mundo.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-[60px_1fr] gap-3 md:gap-5 items-start pt-6 border-t border-[#2b2b2b]">
+                    <div
+                        class="relative font-mono text-[11px] md:text-right md:pr-3 md:border-r md:border-[#3c3c3c] pt-1 select-none leading-tight whitespace-nowrap">
+                        <span
+                            class="hidden md:block absolute -right-[5px] top-2.5 w-2 h-2 rounded-full bg-[#dcdcaa] ring-4 ring-[#252526]"></span>
+                        <span class="text-[#858585]">02</span>
+                        <span class="block text-[#b5cea8] font-semibold">set/25</span>
+                        <span class="block text-[9.5px] text-[#6a9955]">// início</span>
+                    </div>
+
+                    <div class="space-y-4 leading-relaxed">
+                        <h2
+                            class="text-xl sm:text-2xl font-bold text-white font-mono border-b border-[#2b2b2b] pb-2">
+                            <span class="text-[#569cd6]">#</span> Como eu fui parar na TI?
+                        </h2>
+                        <h3 class="text-lg font-semibold text-[#dcdcaa] font-mono">
+                            Tudo começou com um curso grátis do Senac...
+                        </h3>
+                        <p>Era uma tarde comum e estava eu <em class="text-[#ce9178]">scrollando</em> o feed do Instagram
+                            quando, de repente, me deparo com um post da prefeitura da minha cidade. Normalmente eu só
+                            arrastaria pra cima e passaria batido, mas, na imagem em questão, algo chamou minha atenção:
+                            as palavras "curso" e "gratuito" estavam na mesma frase.</p>
+                        <p>Sendo eu uma pessoa nem tão comum quanto aquela tarde que ama aprender coisas novas pelo simples
+                            fato de aprender mesmo, pensei: "hm, deixa eu dar uma olhada nisso". Abri o post pra saber
+                            mais informações e vi que os cursos eram da área de informática. Isso foi um balde de água
+                            fria! Apesar de eu ser uma pessoa que sempre teve facilidade com tecnologia e com alguns
+                            certificados de cursos de informática feitos na adolescência <em class="text-[#ce9178]">(Windows
+                                XP mandou lembrança!)</em>, essa era uma área que, definitivamente, eu não tinha o menor
+                            interesse em trabalhar. Os cursos que eu tinha feito, os fiz porque cursos de informática na
+                            época eram como o inglês hoje em dia - o mínimo para o mercado de trabalho. Eu pensava que
+                            trabalhar com TI era coisa de nerd e não considero que eu seja uma dessas pessoas. Então,
+                            depois de analisar, resolvi que não iria fazer e continuei arrastando pra cima à procura de
+                            memes que me rendessem boas risadas.</p>
+                        <p>Mas, por coincidência ou não, uma prima minha que trabalha na prefeitura me enviou o mesmo post
+                            seguido de um "Dada, a prefeitura fez uma parceria com o Senac e estão tentando trazer alguns
+                            cursos grátis aqui pra cidade, mas pra isso eles precisam do apoio da população e como eu sei
+                            que você gosta de fazer cursos te mandei pra você ver". Eu comentei que já tinha visto no
+                            Insta e que eu não tinha ficado interessada e tal... mas, depois de saber que se não
+                            formasse turma os cursos não poderiam ser ofertados, eu decidi fazer só pra exercitar meu
+                            cérebro mesmo.</p>
+                        <p>Pois bem, voltei a olhar a foto com os cursos oferecidos e pensei: "eu vou fazer o curso que
+                            eu menos sei a respeito pra forçar meu cérebro a aprender algo totalmente novo". Porém, a
+                            maioria dos cursos eu já tinha tido contato, mas um deles eu nunca nem tinha ouvido falar:
+                            <strong class="text-[#4ec9b0]">Lógica de Programação</strong>. Eu olhei pra tela do celular e
+                            pensei: "que negócio é esse, gente?", pesquisei no Google o que era e não entendi nada. Daí
+                            eu falei: "é esse!".</p>
+                        <p>No outro dia, lá estava eu, na prefeitura, plena com meus documentos em mãos realizando minha
+                            inscrição. Deu tudo certo. Aí era só esperar o dia das aulas começarem e ir com Deus.</p>
+                        <p>Enfim, chegou o grande dia. Era uma segunda-feira chuvosa, dia <strong
+                                class="text-[#b5cea8] font-mono">22 de setembro de 2025</strong>. O primeiro dia foi
+                            aquele clichê de início de curso. O coordenador apresentou a estrutura do curso e tal e
+                            depois pediu para cada um dizer o nome e o motivo de estar ali. Imagine que as cadeiras da
+                            sala estavam dispostas como um "u". As apresentações começaram em uma ponta e eu estava sentada
+                            na outra, ou seja, eu seria a última a se apresentar. Alguns foram falando que estavam lá
+                            pois queriam fazer transição de carreira, outros porque queriam iniciar uma carreira na TI e
+                            blá blá blá. Quando chegou a minha vez eu me apresentei exatamente assim: "Olá! Eu sou a
+                            Dayane. Tenho 28 anos e estou fazendo esse curso por dois motivos: primeiro, porque é de
+                            graça e, segundo, porque eu quero exercitar meu cérebro. Eu não tenho interesse em seguir
+                            carreira nessa área, só quero aprender uma coisa nova mesmo". Eles riram. Acho que não estavam
+                            preparados para a minha sinceridade. Depois disso, a gente fez um exercício em grupo e no
+                            outro dia o professor iria iniciar o conteúdo do curso propriamente dito.</p>
+
+                        <div class="space-y-4 pt-6 mt-6 border-t border-[#2b2b2b]">
+                            <h3 class="text-lg font-semibold text-[#dcdcaa] font-mono">
+                                Algoritmo e a virada de chave
+                            </h3>
+                            <p>O professor começou o conteúdo com o básico da Lógica de Programação: <strong
+                                    class="text-[#4ec9b0]">algoritmo</strong>. Ele projetou essa palavra na tela, apontou
+                                pra um dos colegas e disse: "Suponha que você precise trocar uma lâmpada <em
+                                    class="text-[#ce9178]">(clássico!)</em>, o que você faria?". O rapaz começou a falar
+                                e, obviamente, esqueceu de citar vários passos importantes que a gente faz no automático,
+                                por isso nem lembramos de dizer. Isso nos rendeu boas gargalhadas <em
+                                    class="text-[#ce9178]">(e, provavelmente, um trauma pro colega...)</em>! À medida que
+                                o professor ia citando os furos no passo a passo dele, eu fui entendendo o que ele
+                                pretendia que fosse feito. Tinha que ser passado todos os passos, tintim por tintim.
+                                Enquanto eu estava pensando nisso, ele virou pra mim e disse: "Fala quais são os passos
+                                necessários pra fazer um hambúrguer". Eu respondi: "Seria hambúrguer de quê?". Aí ele já
+                                deu uma risada e falou que o caminho era esse mesmo. Respondeu e eu prossegui dando todos
+                                os passos que eu imaginava. Por fim, ele me parabenizou dizendo que foi um ótimo exemplo de
+                                algoritmo e, a partir dali, iniciou a explicação da matéria.</p>
+                            <p>Eu saí daquela aula extremamente empolgada. Não simplesmente porque tinha aprendido o
+                                conceito de algoritmo, mas porque na hora que eu fui entendendo o que era eu pensei: "É
+                                assim que a minha cabeça funciona!". Sim. Minha cabeça funciona em passo a passo e isso era
+                                uma coisa que eu nunca tinha conseguido definir completamente. Eu dizia que eu sentia como
+                                se minha mente tivesse várias caixinhas com coisas guardadas <em
+                                    class="text-[#ce9178]">(variáveis, talvez?)</em>, mas que eu só conseguia abrir uma
+                                caixinha por vez. Para você ter uma ideia, quando eu comecei a aprender a cozinhar, na
+                                minha adolescência, eu fazia primeiro o arroz e ficava na beira do fogão esperando
+                                terminar, depois eu fazia o feijão, depois as outras coisas. Uma coisa por vez. Se não
+                                fosse assim, eu queimava um ou outro... ou todos! Hoje em dia, eu melhorei bastante nesse
+                                aspecto. Mas até chegar nesse ponto, tive <em class="text-[#ce9178]">bugs</em> para dar,
+                                vender, emprestar e jogar fora! <em class="text-[#ce9178]">(De vez em quando ainda
+                                    acontece, mas ninguém precisa saber disso...)</em></p>
+                            <p>Fato é que, a partir daquela aula, eu fui me apaixonando por aquilo. Eu chegava em casa,
+                                relia o material, fazia os exercícios, anotava as dúvidas... enfim, eu realmente estava
+                                deslumbrada com aquele conhecimento novo! A virada de chave ocorreu quando ainda na primeira semana de
+                                aula o professor me perguntou se eu já tinha feito curso de programação ou já tinha
+                                trabalhado na área e eu respondi que não, que ali era o meu primeiro contato com esse
+                                universo. Ele fez uma cara de espanto e soltou um: "Porra!". Ali, naquele momento, eu
+                                percebi que eu tinha potencial. E a partir daquele dia, eu decidi que iria continuar
+                                estudando programação até onde eu conseguisse.</p>
+                            <p>Eu terminei aquele curso em uma sexta-feira calorenta com um céu estrelado, dia <strong
+                                    class="text-[#b5cea8] font-mono">17 de outubro de 2025</strong>. Ao final do curso,
+                                eu já tinha decidido que queria seguir carreira na área de TI. E eu estava feliz por ter
+                                concluído o meu primeiro passo dessa jornada. Eu nunca vou conseguir expressar em palavras
+                                tamanha gratidão por aprender tanto em tão pouco tempo. Sou grata ao Senac MG, à
+                                prefeitura de Carandaí-MG, à minha prima Gislene que me enviou aquela mensagem, ao
+                                professor Vitor por passar o conhecimento de forma tão simples e eficiente <em
+                                    class="text-[#ce9178]">(ele é muito fera!)</em> e aos colegas pela companhia e
+                                aprendizado mútuo.</p>
+                            <p>Interessante que, escrevendo isso após um ano, eu vejo como a vida é imprevisível. E como
+                                isso pode ser incrível. Naquela noite chuvosa de uma segunda-feira, eu entrei naquela sala
+                                de aula com um único objetivo: aprender algo novo. E, a partir daquele dia, um mundo novo
+                                abriu-se para mim. <strong class="text-[#4ec9b0]">A TI me encontrou</strong>.</p>
+
+                            <figure class="my-6 mx-auto max-w-md space-y-2">
+                                <img src="imagens/foto-formatura-senac.jpg"
+                                    alt="Foto onde estou segurando o certificado do curso de Lógica de Programação na formatura do Senac MG"
+                                    class="w-full rounded-md border border-[#3c3c3c] shadow-lg">
+                                <figcaption class="text-xs font-mono text-[#6a9955] text-center">
+                                    // Eu, minhas coxas grossas e meu certificado de Lógica.
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--
+            <section id="senac" class="bg-[#252526] border border-[#2b2b2b] rounded-md p-6 sm:p-8 space-y-6">
+                <div class="border-b border-[#2b2b2b] pb-4 flex flex-wrap items-center justify-between gap-3">
+                    <div class="space-y-1">
+                        <h2 class="text-2xl font-bold text-white font-mono">
+                            <span class="text-[#569cd6]">#</span> Senac — Lógica de Programação
+                        </h2>
+                        <p class="text-sm text-[#858585] font-mono">
+                            22/09/2025 a 17/10/2025 • Termos e exercícios resolvidos no GitHub
+                        </p>
+                    </div>
+                    <span class="text-xs font-mono text-[#b5cea8] bg-[#1f1f1f] px-2.5 py-1 rounded border border-[#3c3c3c]">
+                        Concluído
+                    </span>
+                </div>
+
+                <article class="bg-[#1f1f1f] border border-[#3c3c3c] rounded-md p-6 space-y-6">
+                    <div class="space-y-3">
+                        <h3 class="text-sm font-mono uppercase tracking-wider text-[#3794ff]">Exercícios resolvidos (GitHub)</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <a href="https://github.com/daydutra/SEU-REPO/tree/main/senac/logica-de-programacao/exercicios"
+                                target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 bg-[#252526] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3.5 py-2.5 rounded transition-colors">
+                                <i class="fa-brands fa-github text-sm"></i>
+                                <span>Exercícios do Senac</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h3 class="text-sm font-mono uppercase tracking-wider text-[#3794ff]">Termos que aprendi</h3>
+                        <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
+                            <div class="bg-[#252526] border border-[#2b2b2b] rounded p-3">
+                                <dt class="font-mono text-[#4ec9b0] font-semibold">Algoritmo</dt>
+                                <dd class="text-[#cccccc] mt-1">Sequência finita e ordenada de passos para resolver um problema.</dd>
+                            </div>
+                            <div class="bg-[#252526] border border-[#2b2b2b] rounded p-3">
+                                <dt class="font-mono text-[#4ec9b0] font-semibold">Bug</dt>
+                                <dd class="text-[#cccccc] mt-1">Falha ou comportamento inesperado na lógica/código.</dd>
+                            </div>
+                            <div class="bg-[#252526] border border-[#2b2b2b] rounded p-3">
+                                <dt class="font-mono text-[#4ec9b0] font-semibold">Passo a passo</dt>
+                                <dd class="text-[#cccccc] mt-1">Decomposição de uma tarefa em instruções claras e sem lacunas.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+            </section>
+            -->
+
+            <!--
+            <section id="tecnico-informatica" class="bg-[#252526] border border-[#2b2b2b] rounded-md p-6 sm:p-8 space-y-8">
+                <div class="border-b border-[#2b2b2b] pb-4 flex flex-wrap items-center justify-between gap-4">
+                    <div class="space-y-1">
+                        <h2 class="text-2xl font-bold text-white font-mono">
+                            <span class="text-[#569cd6]">#</span> Técnico em Informática
+                        </h2>
+                        <p class="text-sm text-[#858585] font-mono">
+                            Semestres separados por disciplinas, links para o GitHub e termos aprendidos
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono">
+                        <a href="#semestre-1"
+                            class="px-3 py-1.5 rounded bg-[#1f1f1f] border border-[#3c3c3c] text-[#cccccc] hover:border-[#007acc] hover:text-white transition-colors">
+                            1º Semestre
+                        </a>
+                        <a href="#semestre-2"
+                            class="px-3 py-1.5 rounded bg-[#1f1f1f] border border-[#3c3c3c] text-[#cccccc] hover:border-[#007acc] hover:text-white transition-colors">
+                            2º Semestre
+                        </a>
+                    </div>
+                </div>
+
+                <div class="space-y-3 leading-relaxed">
+                    <h3 class="text-lg font-semibold text-[#dcdcaa] font-mono">
+                        E o que aconteceu depois?
+                    </h3>
+                    <p>Bem, durante uma das aulas do curso de Lógica, eu escutei o professor comentando com um colega que
+                        o Instituto Federal em Barbacena estava com inscrições abertas para os cursos técnicos, dentre
+                        eles o Técnico em Informática. Eu, que não sou boba nem nada, guardei aquela informação para dar
+                        uma olhada quando chegasse em casa.</p>
+                    <p>Vale a pena ressaltar que, a essa altura, eu já tinha decidido duas coisas: primeiro, que eu iria
+                        iniciar uma carreira na TI e, segundo, que eu iria fazer um curso técnico antes do superior. Eu
+                        optei por seguir esse caminho, porque, ao meu ver, o curso técnico me daria uma boa base do que
+                        eu precisaria aprender para, então, decidir por qual caminho seguir na área. E um detalhe: até
+                        aquele momento, eu nunca tinha aberto ou formatado um computador na vida! Então, eu estava
+                        disposta a seguir com paciência, dando um passo de cada vez.</p>
+                    <p>Chegando em casa, entrei no site e fiz a inscrição pro Técnico em Informática. Passei por todas as
+                        etapas do processo seletivo e, de fato, realizei a matrícula para o curso. Definitivamente, em
+                        <strong class="text-[#b5cea8] font-mono">2026</strong>, eu daria mais um passo na minha jornada. E, enquanto esse dia não chegava, eu continuei
+                        estudando pelo YouTube <em class="text-[#ce9178]">(Guanabara, te amo!)</em> para não perder o fio da meada.</p>
+                </div>
+
+                <article id="semestre-1" class="bg-[#1f1f1f] border border-[#3c3c3c] rounded-md p-6 space-y-6">
+                    <header class="border-b border-[#2b2b2b] pb-3 flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="text-xl font-bold text-[#dcdcaa] font-mono">
+                            1º Semestre — what a wonderful world!
+                        </h3>
+                        <span class="text-xs font-mono text-[#b5cea8] bg-[#252526] px-2.5 py-1 rounded border border-[#2b2b2b]">
+                            Concluído
+                        </span>
+                    </header>
+
+                    <div class="space-y-3 leading-relaxed">
+                        <h4 class="text-sm font-mono uppercase tracking-wider text-[#3794ff]">Experiência do semestre</h4>
+                        <p>Éramos eu, minha mochila véia de guerra e um sonho. Eu estava empolgada por estar de volta à uma
+                            sala de aula. E estava muito feliz por estar estudando em uma instituição de excelência. Eu já fui
+                            sabendo que não seria fácil, mas estava disposta a encarar o desafio.</p>
+                        <p>E que baita desafio! No primeiro semestre tive as disciplinas de Sistemas Operacionais, Lógica de
+                            Programação I, Introdução à Informática, Aplicativos Computacionais e Inglês Técnico. A primeira
+                            vez que vi um terminal na vida foi na aula de Sistemas e eu pensei: "que merda é essa?!". Quando
+                            começamos a aprender os comandos básicos eu só pensava: "quer dizer que a gente mexe no
+                            computador por essa telinha preta? Tipo Matrix?". Era um mundo totalmente novo para mim. E que
+                            mundo maravilhoso!</p>
+                        <p>Ao final do primeiro semestre, muita coisa já estava fazendo sentido para mim. E a cada novo
+                            aprendizado eu ficava mais apaixonada por aquilo tudo. Passei de primeira em todas as matérias.
+                            E estava pronta para o segundo semestre.</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h4 class="text-sm font-mono uppercase tracking-wider text-[#3794ff]">Disciplinas</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <section class="bg-[#252526] border border-[#2b2b2b] rounded-md p-5 space-y-3">
+                                <h5 class="font-mono text-base font-semibold text-white">Sistemas Operacionais</h5>
+                                <p class="text-sm text-[#cccccc] leading-relaxed">
+                                    Onde conheci o terminal de perto e entendi que dá para controlar o sistema sem depender só de clique.
+                                </p>
+                                <div class="text-xs space-y-1">
+                                    <p class="font-mono text-[#4ec9b0]">Termos: <span class="text-[#cccccc]">Terminal / CLI, processos, permissões</span></p>
+                                </div>
+                                <a href="https://github.com/daydutra/SEU-REPO/tree/main/tecnico-informatica/semestre-1/sistemas-operacionais"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-2 bg-[#1f1f1f] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3 py-2 rounded transition-colors">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Exercícios e notas</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                            </section>
+
+                            <section class="bg-[#252526] border border-[#2b2b2b] rounded-md p-5 space-y-3">
+                                <h5 class="font-mono text-base font-semibold text-white">Lógica de Programação I</h5>
+                                <p class="text-sm text-[#cccccc] leading-relaxed">
+                                    Base de raciocínio algorítmico, estruturas de decisão, repetição e resolução de problemas.
+                                </p>
+                                <div class="text-xs space-y-1">
+                                    <p class="font-mono text-[#4ec9b0]">Termos: <span class="text-[#cccccc]">Algoritmo, variável, condição, laço</span></p>
+                                </div>
+                                <a href="https://github.com/daydutra/SEU-REPO/tree/main/tecnico-informatica/semestre-1/logica-de-programacao-1"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-2 bg-[#1f1f1f] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3 py-2 rounded transition-colors">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Exercícios resolvidos</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                            </section>
+
+                            <section class="bg-[#252526] border border-[#2b2b2b] rounded-md p-5 space-y-3">
+                                <h5 class="font-mono text-base font-semibold text-white">Introdução à Informática</h5>
+                                <p class="text-sm text-[#cccccc] leading-relaxed">
+                                    Arquitetura básica, hardware, software e fundamentos da computação.
+                                </p>
+                                <div class="text-xs space-y-1">
+                                    <p class="font-mono text-[#4ec9b0]">Termos: <span class="text-[#cccccc]">CPU, memória, barramento, firmware</span></p>
+                                </div>
+                                <a href="https://github.com/daydutra/SEU-REPO/tree/main/tecnico-informatica/semestre-1/introducao-a-informatica"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-2 bg-[#1f1f1f] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3 py-2 rounded transition-colors">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Materiais no GitHub</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                            </section>
+
+                            <section class="bg-[#252526] border border-[#2b2b2b] rounded-md p-5 space-y-3">
+                                <h5 class="font-mono text-base font-semibold text-white">Aplicativos Computacionais</h5>
+                                <p class="text-sm text-[#cccccc] leading-relaxed">
+                                    Ferramentas de produtividade, planilhas, documentos e organização de arquivos.
+                                </p>
+                                <div class="text-xs space-y-1">
+                                    <p class="font-mono text-[#4ec9b0]">Termos: <span class="text-[#cccccc]">Fórmulas, referências, automação básica</span></p>
+                                </div>
+                                <a href="https://github.com/daydutra/SEU-REPO/tree/main/tecnico-informatica/semestre-1/aplicativos-computacionais"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-2 bg-[#1f1f1f] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3 py-2 rounded transition-colors">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Arquivos e listas</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                            </section>
+
+                            <section class="bg-[#252526] border border-[#2b2b2b] rounded-md p-5 space-y-3 md:col-span-2">
+                                <h5 class="font-mono text-base font-semibold text-white">Inglês Técnico</h5>
+                                <p class="text-sm text-[#cccccc] leading-relaxed">
+                                    Leitura de documentações, mensagens de erro e vocabulário essencial da área.
+                                </p>
+                                <div class="text-xs space-y-1">
+                                    <p class="font-mono text-[#4ec9b0]">Termos: <span class="text-[#cccccc]">Bug, deployment, repository, issue</span></p>
+                                </div>
+                                <a href="https://github.com/daydutra/SEU-REPO/tree/main/tecnico-informatica/semestre-1/ingles-tecnico"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-2 bg-[#1f1f1f] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3 py-2 rounded transition-colors">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Vocabulário e atividades</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="semestre-2" class="bg-[#1f1f1f] border border-[#3c3c3c] rounded-md p-6 space-y-6">
+                    <header class="border-b border-[#2b2b2b] pb-3 flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="text-xl font-bold text-[#dcdcaa] font-mono">
+                            2º Semestre — onde o filho chora e a mão não vê...
+                        </h3>
+                        <span class="text-xs font-mono text-[#3794ff] bg-[#252526] px-2.5 py-1 rounded border border-[#2b2b2b]">
+                            Em andamento
+                        </span>
+                    </header>
+
+                    <div class="space-y-3 leading-relaxed">
+                        <h4 class="text-sm font-mono uppercase tracking-wider text-[#3794ff]">Experiência do semestre</h4>
+                        <p>É meus amigos, o bagulho é doido <em class="text-[#ce9178]">(sinto que não vai sobrar neurônios pro terceiro
+                                semestre)</em>! Eu ainda estou cursando o segundo período, quando acabar venho contar minha
+                            experiência para vocês.</p>
+                        <p>Então, me acompanhe pra saber.</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h4 class="text-sm font-mono uppercase tracking-wider text-[#3794ff]">Disciplinas</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <section class="bg-[#252526] border border-[#2b2b2b] rounded-md p-5 space-y-3">
+                                <h5 class="font-mono text-base font-semibold text-white">Nome da disciplina</h5>
+                                <p class="text-sm text-[#cccccc] leading-relaxed">
+                                    Resumo rápido do que você está aprendendo nessa matéria.
+                                </p>
+                                <div class="text-xs space-y-1">
+                                    <p class="font-mono text-[#4ec9b0]">Termos: <span class="text-[#cccccc]">Adicione os termos aqui</span></p>
+                                </div>
+                                <a href="https://github.com/daydutra/SEU-REPO/tree/main/tecnico-informatica/semestre-2/disciplina-exemplo"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center gap-2 bg-[#1f1f1f] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3 py-2 rounded transition-colors">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>Exercícios e materiais</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </a>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            -->
+
+            <!--
+            <section id="lives" class="bg-[#252526] border border-[#2b2b2b] rounded-md p-6 sm:p-8 space-y-6">
+                <div class="border-b border-[#2b2b2b] pb-3 flex flex-wrap items-center justify-between gap-3">
+                    <div class="space-y-1">
+                        <h2 class="text-2xl font-bold text-white font-mono">
+                            <span class="text-[#569cd6]">#</span> Jornada Programação do Zero — Materiais &amp; PDFs
+                        </h2>
+                        <p class="text-sm text-[#858585] font-mono">
+                            Links para os PDFs das lives e materiais extras hospedados no GitHub
+                        </p>
+                    </div>
+                    <a href="https://github.com/daydutra/SEU-REPO/tree/main/jornada-programacao-do-zero"
+                        target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 bg-[#1f1f1f] hover:bg-[#2d2d30] border border-[#3c3c3c] hover:border-[#007acc] text-xs font-mono text-[#3794ff] px-3.5 py-2 rounded transition-colors shrink-0">
+                        <i class="fa-brands fa-github"></i>
+                        <span>Ver pasta completa</span>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <article
+                        class="bg-[#1f1f1f] border border-[#3c3c3c] rounded-md p-5 flex items-start justify-between gap-4 hover:border-[#007acc] transition-colors">
+                        <div class="space-y-1">
+                            <p class="text-xs font-mono text-[#ce9178]">Jornada Programação do Zero • Live 01 • PDF</p>
+                            <h3 class="text-base font-semibold text-white">
+                                Nome do material da live
+                            </h3>
+                        </div>
+
+                        <a href="https://github.com/daydutra/SEU-REPO/blob/main/jornada-programacao-do-zero/live-01.pdf"
+                            target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 bg-[#007acc] hover:bg-[#1f8ad2] text-white text-xs font-mono px-3 py-2 rounded transition-colors shrink-0">
+                            <i class="fa-solid fa-file-pdf"></i>
+                            <span>Abrir</span>
+                        </a>
+                    </article>
+
+                    <article
+                        class="bg-[#1f1f1f] border border-[#3c3c3c] rounded-md p-5 flex items-start justify-between gap-4 hover:border-[#007acc] transition-colors">
+                        <div class="space-y-1">
+                            <p class="text-xs font-mono text-[#4ec9b0]">Estudo Extra • GitHub</p>
+                            <h3 class="text-base font-semibold text-white">
+                                Checklist / Resumo complementar
+                            </h3>
+                        </div>
+
+                        <a href="https://github.com/daydutra/SEU-REPO/tree/main/jornada-programacao-do-zero/extras"
+                            target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 bg-[#252526] hover:bg-[#2d2d30] border border-[#3c3c3c] text-white text-xs font-mono px-3 py-2 rounded transition-colors shrink-0">
+                            <i class="fa-brands fa-github"></i>
+                            <span>Ver</span>
+                        </a>
+                    </article>
+                </div>
+            </section>
+            -->
+
+        </main>
+    </div>
+
+    <footer class="bg-[#007acc] text-white text-xs font-mono py-1.5 px-4">
+        <div class="w-full flex flex-wrap items-center justify-between gap-2">
+            <span><i class="fa-solid fa-code-branch mr-1"></i> main • Diário de TI</span>
+            <span>UTF-8 • PT-BR • © 2026 Dayane Dutra</span>
+        </div>
+    </footer>
+
+    <button id="btn-topo" type="button" title="Voltar ao topo" aria-label="Voltar ao topo"
+        class="fixed bottom-9 right-5 z-20 w-10 h-10 rounded bg-[#252526] border border-[#3c3c3c] text-[#cccccc] hover:text-white hover:border-[#007acc] hover:bg-[#007acc] flex items-center justify-center shadow-lg transition-colors cursor-pointer">
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <script>
+        document.getElementById('btn-topo').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            document.querySelectorAll('main, [data-scroll], .overflow-y-auto, .overflow-auto').forEach((el) => {
+                if (el.scrollTop > 0) el.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
